@@ -1,0 +1,36 @@
+R_DEF: Internal format may change without notice
+local
+color black
+color purple_500
+color purple_700
+color teal_200
+color teal_700
+color white
+drawable ic_add
+id action_search
+id btnPickImage
+id btnSave
+id etContent
+id etTitle
+id fabAdd
+id ivImage
+id ivThumbnail
+id recyclerView
+id tvContent
+id tvDate
+id tvTitle
+layout activity_main
+layout activity_note_edit
+layout item_note
+menu menu_main
+mipmap ic_launcher
+mipmap ic_launcher_round
+string add_note
+string app_name
+string hint_content
+string hint_title
+string note_image
+string pick_image
+string save
+string search
+style Theme.LocalNotesApp

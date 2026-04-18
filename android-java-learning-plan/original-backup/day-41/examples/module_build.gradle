@@ -1,0 +1,29 @@
+// 示例：user-module / order-module 的 build.gradle 关键配置
+// 说明：每个使用 ARouter 注解的模块都必须引入 arouter-compiler
+
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'com.example.day41.user'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 21
+        targetSdk 34
+    }
+}
+
+dependencies {
+    // 基础模块（BaseActivity、通用工具）
+    implementation project(':base')
+
+    // 接口契约模块（编译隔离的关键）
+    implementation project(':user-api')
+
+    // ARouter 运行时
+    implementation 'com.alibaba:arouter-api:1.5.2'
+    // ARouter 注解处理器（生成路由索引类）
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+}

@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.notes.app-mergeDebugResources-35:/layout/activity_main.xml",
+        "source": "com.example.notes.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.notes.app-mergeDebugResources-35:/layout/activity_note_edit.xml",
+        "source": "com.example.notes.app-main-38:/layout/activity_note_edit.xml"
+    },
+    {
+        "merged": "com.example.notes.app-mergeDebugResources-35:/layout/item_note.xml",
+        "source": "com.example.notes.app-main-38:/layout/item_note.xml"
+    }
+]

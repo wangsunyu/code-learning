@@ -1,0 +1,39 @@
+// news-module / user-module / search-module 的 build.gradle 示例
+// 关键：每个使用 ARouter 注解的模块都必须引入 arouter-compiler
+
+plugins {
+    id 'com.android.library'
+}
+
+android {
+    namespace 'com.example.day42.news'
+    compileSdk 34
+
+    defaultConfig {
+        minSdk 21
+        targetSdk 34
+    }
+
+    // 配置 sourceSets，使 debug 变体使用独立的 AndroidManifest.xml
+    sourceSets {
+        main {
+            manifest.srcFile 'src/main/AndroidManifest.xml'
+        }
+        debug {
+            manifest.srcFile 'src/debug/AndroidManifest.xml'
+        }
+    }
+}
+
+dependencies {
+    // 基础模块
+    implementation project(':base')
+
+    // 接口契约模块（编译隔离的关键）
+    implementation project(':news-api')
+    implementation project(':user-api')
+
+    // ARouter 运行时与注解处理器
+    implementation 'com.alibaba:arouter-api:1.5.2'
+    annotationProcessor 'com.alibaba:arouter-compiler:1.5.2'
+}

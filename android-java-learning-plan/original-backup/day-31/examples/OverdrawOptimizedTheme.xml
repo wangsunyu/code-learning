@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Theme that removes the default window background to eliminate
+  a full-screen overdraw layer when the root view already provides one.
+-->
+<resources>
+    <style name="Theme.Optimized" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Remove window background; root layout will draw its own -->
+        <item name="android:windowBackground">@null</item>
+        <item name="android:colorBackground">@android:color/white</item>
+    </style>
+</resources>

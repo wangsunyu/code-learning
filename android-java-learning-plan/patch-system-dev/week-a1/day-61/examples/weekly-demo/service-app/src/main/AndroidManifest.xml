@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.counterservice">
+
+    <application
+        android:label="CounterService"
+        android:theme="@android:style/Theme.NoDisplay">
+
+        <service
+            android:name=".CounterService"
+            android:process=":counter"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="com.example.counterservice.ACTION_COUNTER" />
+            </intent-filter>
+        </service>
+    </application>
+</manifest>

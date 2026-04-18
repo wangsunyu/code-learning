@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/nav_graph"
+    app:startDestination="@id/habitsFragment">
+
+    <fragment
+        android:id="@+id/habitsFragment"
+        android:name="com.example.habit.HabitsFragment"
+        android:label="@string/habits" />
+
+    <fragment
+        android:id="@+id/statisticsFragment"
+        android:name="com.example.habit.StatisticsFragment"
+        android:label="@string/statistics" />
+
+    <fragment
+        android:id="@+id/settingsFragment"
+        android:name="com.example.habit.SettingsFragment"
+        android:label="@string/settings" />
+</navigation>

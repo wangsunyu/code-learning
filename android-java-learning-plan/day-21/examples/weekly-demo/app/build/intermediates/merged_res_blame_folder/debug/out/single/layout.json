@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/item_weather.xml",
+        "source": "com.example.weather.app-main-34:/layout/item_weather.xml"
+    },
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/fragment_search.xml",
+        "source": "com.example.weather.app-main-34:/layout/fragment_search.xml"
+    },
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/fragment_city_list.xml",
+        "source": "com.example.weather.app-main-34:/layout/fragment_city_list.xml"
+    },
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/fragment_settings.xml",
+        "source": "com.example.weather.app-main-34:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/activity_main.xml",
+        "source": "com.example.weather.app-main-34:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.weather.app-mergeDebugResources-31:/layout/activity_weather_detail.xml",
+        "source": "com.example.weather.app-main-34:/layout/activity_weather_detail.xml"
+    }
+]

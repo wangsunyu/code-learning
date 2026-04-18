@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">HelloWorld</string>
+    <string name="hello_android">Hello, Android!</string>
+    <string name="hello_android_cn">你好，Android！</string>
+    <string name="click_me">Click Me</string>
+</resources>

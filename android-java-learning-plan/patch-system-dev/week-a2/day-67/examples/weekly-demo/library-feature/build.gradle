@@ -1,0 +1,11 @@
+plugins {
+    id 'weeka2.android.library'
+}
+
+android {
+    namespace 'com.example.libraryfeature'
+}
+
+dependencies {
+    api project(':library-core')
+}

@@ -1,0 +1,7 @@
+plugins {
+    id 'weeka2.android.library'
+}
+
+android {
+    namespace 'com.example.librarycore'
+}

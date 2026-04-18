@@ -1,0 +1,90 @@
+[
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/drawable_placeholder_image.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/drawable/placeholder_image.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_fragment_news_detail.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/fragment_news_detail.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-merged_res-49:/menu_bottom_nav_menu.xml.flat",
+        "source": "com.example.newsjetpack.app-main-51:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_fragment_news_list.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/fragment_news_list.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_fragment_profile.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/navigation_nav_graph.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/navigation/nav_graph.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_fragment_favorites.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/menu_bottom_nav_menu.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/menu/bottom_nav_menu.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_item_news.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/item_news.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/layout_activity_main.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-merged_res-49:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "/Users/wsy/.gradle/daemon/8.4/com.example.newsjetpack.app-main-51:/mipmap-hdpi/ic_launcher.xml"
+    }
+]

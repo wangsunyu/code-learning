@@ -1,0 +1,105 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.gradletask'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.gradletask"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}
+
+// ==================== 自定义 Task 示例 ====================
+
+// 1. 简单 Hello Task
+tasks.register('hello') {
+    group = 'custom'
+    description = 'Prints a greeting message'
+    doLast {
+        println '========================================'
+        println 'Hello from custom Gradle Task!'
+        println '========================================'
+    }
+}
+
+// 2. 生成版本信息文件的 Task
+tasks.register('generateVersionInfo') {
+    group = 'custom'
+    description = 'Generates a version info file in build directory'
+
+    outputs.file file("$buildDir/version-info.txt")
+
+    doLast {
+        def versionFile = file("$buildDir/version-info.txt")
+        versionFile.parentFile.mkdirs()
+        versionFile.text = """Application: ${android.defaultConfig.applicationId}
+Version Name: ${android.defaultConfig.versionName}
+Version Code: ${android.defaultConfig.versionCode}
+Build Time: ${new Date()}
+"""
+        println "Version info written to: ${versionFile.absolutePath}"
+    }
+}
+
+// 3. 统计代码行数的 Task
+tasks.register('countLines') {
+    group = 'custom'
+    description = 'Counts lines of Java code in src directory'
+
+    doLast {
+        def srcDir = file('src/main/java')
+        if (!srcDir.exists()) {
+            println 'No Java source directory found.'
+            return
+        }
+
+        def totalLines = 0
+        def fileCount = 0
+        srcDir.eachFileRecurse { file ->
+            if (file.name.endsWith('.java')) {
+                fileCount++
+                totalLines += file.readLines().size()
+            }
+        }
+        println "Java files: $fileCount"
+        println "Total lines: $totalLines"
+    }
+}
+
+// 4. 生命周期钩子示例
+afterEvaluate {
+    println "[Hook] afterEvaluate: Application ID is ${android.defaultConfig.applicationId}"
+}
+
+tasks.whenTaskAdded { task ->
+    if (task.name.contains('Merge') && task.name.contains('Resources')) {
+        println "[Hook] Resource task detected: ${task.name}"
+    }
+}
+
+// 5. 让 generateVersionInfo 在 assembleDebug 之前执行
+tasks.named('assembleDebug') {
+    dependsOn 'generateVersionInfo'
+}

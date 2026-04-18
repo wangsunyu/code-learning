@@ -1,0 +1,58 @@
+[
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xxxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/drawable_placeholder_image.xml.flat",
+        "source": "com.example.news.app-main-39:/drawable/placeholder_image.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-hdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-hdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/layout_activity_main.xml.flat",
+        "source": "com.example.news.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xxxhdpi_ic_launcher.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xxxhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-hdpi_ic_launcher.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-hdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xxhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xxhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xhdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xhdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-mdpi_ic_launcher.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-mdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-mdpi_ic_launcher_round.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-mdpi/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/layout_item_news.xml.flat",
+        "source": "com.example.news.app-main-39:/layout/item_news.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/mipmap-xhdpi_ic_launcher.xml.flat",
+        "source": "com.example.news.app-main-39:/mipmap-xhdpi/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.news.app-merged_res-37:/layout_activity_news_detail.xml.flat",
+        "source": "com.example.news.app-main-39:/layout/activity_news_detail.xml"
+    }
+]

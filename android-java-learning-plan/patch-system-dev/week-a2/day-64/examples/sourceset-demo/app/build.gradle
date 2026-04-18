@@ -1,0 +1,48 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.sourcesetdemo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.sourcesetdemo"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        debug {
+            buildConfigField "String", "BUILD_TYPE_NAME", "\"debug\""
+        }
+        release {
+            buildConfigField "String", "BUILD_TYPE_NAME", "\"release\""
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    flavorDimensions "brand"
+    productFlavors {
+        chery {
+            dimension "brand"
+            buildConfigField "String", "BRAND_NAME", "\"Chery\""
+        }
+        exeed {
+            dimension "brand"
+            buildConfigField "String", "BRAND_NAME", "\"Exeed\""
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    package="com.example.day42.news">
+
+    <!--
+        该 Manifest 仅在 debug 变体下生效，用于支持 news-module 的 standalone 独立运行。
+        集成到壳工程时，release 变体会使用 src/main/AndroidManifest.xml（不含 application 节点）。
+    -->
+    <application
+        android:name=".DebugApplication"
+        android:label="News Module"
+        android:theme="@style/Theme.AppCompat.Light.NoActionBar">
+        <activity
+            android:name=".NewsListActivity"
+            android:exported="true">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+    </application>
+</manifest>

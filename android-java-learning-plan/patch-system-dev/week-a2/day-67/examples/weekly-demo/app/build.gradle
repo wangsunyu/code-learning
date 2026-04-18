@@ -1,0 +1,33 @@
+plugins {
+    id 'weeka2.android.application'
+}
+
+android {
+    namespace 'com.example.weeka2demo'
+    defaultConfig {
+        applicationId "com.example.weeka2demo"
+        versionCode 1
+        versionName "1.0"
+    }
+
+    flavorDimensions "brand"
+    productFlavors {
+        chery {
+            dimension "brand"
+            applicationId "com.example.weeka2demo.chery"
+            buildConfigField "String", "CAR_MODEL", "\"Chery E0YFL\""
+            buildConfigField "String", "NAVI_PROVIDER", "\"百度地图\""
+        }
+        exeed {
+            dimension "brand"
+            applicationId "com.example.weeka2demo.exeed"
+            buildConfigField "String", "CAR_MODEL", "\"Exeed LX\""
+            buildConfigField "String", "NAVI_PROVIDER", "\"高德地图\""
+        }
+    }
+}
+
+dependencies {
+    implementation project(':library-feature')
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

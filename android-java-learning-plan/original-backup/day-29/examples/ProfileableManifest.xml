@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  演示：release 包启用 profileable，以便在 Android Studio Profiler 中分析优化后的代码。
+  将该文件放入 src/main/res/xml/profileable_config.xml，并在 AndroidManifest.xml 中引用：
+  <application android:profileable="true" ... />
+-->
+<profileable
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:shell="true" />

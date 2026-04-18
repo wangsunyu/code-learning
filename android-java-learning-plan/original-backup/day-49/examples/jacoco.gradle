@@ -1,0 +1,65 @@
+// app/build.gradle 中引入 JaCoCo 的示例配置（含覆盖率阈值与 generated 代码排除）
+
+plugins {
+    id 'com.android.application'
+    id 'jacoco'
+}
+
+android {
+    buildTypes {
+        debug {
+            testCoverageEnabled true
+        }
+    }
+}
+
+jacoco {
+    toolVersion = "0.8.11"
+}
+
+task jacocoDebugReport(type: JacocoReport, dependsOn: ['testDebugUnitTest']) {
+    reports {
+        xml.required = true
+        html.required = true
+    }
+
+    def fileFilter = [
+        '**/R.class',
+        '**/R$*.class',
+        '**/BuildConfig.*',
+        '**/Manifest*.*',
+        '**/*Test*.*',
+        'android/**/*.*',
+        '**/databinding/**/*.*',
+        '**/*Binding*.*',
+        '**/Dagger*.*',
+        '**/Hilt_*.*',
+        '**/*_Factory*.*',
+        '**/*_MembersInjector*.*',
+        '**/Room*.*'
+    ]
+
+    def debugTree = fileTree(dir: "${buildDir}/tmp/kotlin-classes/debug", excludes: fileFilter)
+    def javaDebugTree = fileTree(dir: "${buildDir}/intermediates/javac/debug", excludes: fileFilter)
+
+    sourceDirectories.setFrom(files("src/main/java", "src/main/kotlin"))
+    classDirectories.setFrom(files([debugTree], [javaDebugTree]))
+    executionData.setFrom(fileTree(dir: buildDir, includes: [
+        'jacoco/testDebugUnitTest.exec'
+    ]))
+}
+
+task jacocoDebugCoverageVerification(type: JacocoCoverageVerification, dependsOn: ['jacocoDebugReport']) {
+    violationRules {
+        rule {
+            limit {
+                counter = 'LINE'
+                minimum = 0.60
+            }
+            limit {
+                counter = 'BRANCH'
+                minimum = 0.50
+            }
+        }
+    }
+}

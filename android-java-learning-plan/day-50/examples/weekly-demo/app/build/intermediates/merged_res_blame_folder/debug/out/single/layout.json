@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/fragment_habits.xml",
+        "source": "com.example.habit.app-main-49:/layout/fragment_habits.xml"
+    },
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/fragment_statistics.xml",
+        "source": "com.example.habit.app-main-49:/layout/fragment_statistics.xml"
+    },
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/dialog_add_habit.xml",
+        "source": "com.example.habit.app-main-49:/layout/dialog_add_habit.xml"
+    },
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/fragment_settings.xml",
+        "source": "com.example.habit.app-main-49:/layout/fragment_settings.xml"
+    },
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/activity_main.xml",
+        "source": "com.example.habit.app-main-49:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.habit.app-mergeDebugResources-46:/layout/item_habit.xml",
+        "source": "com.example.habit.app-main-49:/layout/item_habit.xml"
+    }
+]

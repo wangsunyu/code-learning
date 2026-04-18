@@ -1,0 +1,14 @@
+[
+    {
+        "merged": "com.example.news.app-mergeDebugResources-36:/layout/activity_main.xml",
+        "source": "com.example.news.app-main-39:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.news.app-mergeDebugResources-36:/layout/item_news.xml",
+        "source": "com.example.news.app-main-39:/layout/item_news.xml"
+    },
+    {
+        "merged": "com.example.news.app-mergeDebugResources-36:/layout/activity_news_detail.xml",
+        "source": "com.example.news.app-main-39:/layout/activity_news_detail.xml"
+    }
+]

@@ -1,0 +1,7 @@
+plugins {
+    id 'my.convention.android.library'
+}
+
+android {
+    namespace 'com.example.librarycore'
+}

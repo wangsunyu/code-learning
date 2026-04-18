@@ -1,0 +1,26 @@
+[
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/fragment_favorites.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/fragment_favorites.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/activity_main.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/fragment_news_detail.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/fragment_news_detail.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/fragment_profile.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/fragment_profile.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/fragment_news_list.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/fragment_news_list.xml"
+    },
+    {
+        "merged": "com.example.newsjetpack.app-mergeDebugResources-48:/layout/item_news.xml",
+        "source": "com.example.newsjetpack.app-main-51:/layout/item_news.xml"
+    }
+]

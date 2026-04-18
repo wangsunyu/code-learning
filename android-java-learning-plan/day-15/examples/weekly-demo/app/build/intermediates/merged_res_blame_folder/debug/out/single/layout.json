@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "com.example.myapp-mergeDebugResources-30:/layout/activity_main.xml",
+        "source": "com.example.myapp-main-33:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.myapp-mergeDebugResources-30:/layout/activity_home.xml",
+        "source": "com.example.myapp-main-33:/layout/activity_home.xml"
+    }
+]

@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="purple_200">#FFBB86FC</color>
+    <color name="purple_500">#FF6200EE</color>
+    <color name="purple_700">#FF3700B3</color>
+    <color name="teal_200">#FF03DAC5</color>
+    <color name="teal_700">#FF018786</color>
+    <color name="white">#FFFFFFFF</color>
+    <string name="add_favorite">加入收藏</string>
+    <string name="app_name">NewsJetpack</string>
+    <string name="nav_favorites">收藏</string>
+    <string name="nav_home">首页</string>
+    <string name="nav_profile">我的</string>
+    <string name="news_detail">新闻详情</string>
+    <string name="no_favorites">暂无收藏内容</string>
+    <string name="profile_avatar">头像</string>
+    <string name="profile_desc">这是 Week 7 的周末项目，\n使用 Jetpack 组件构建的新闻阅读应用。\n包含 Room、ViewModel、LiveData、Navigation 等。</string>
+    <string name="profile_email">learner@android.com</string>
+    <string name="profile_name">Android 学习者</string>
+    <string name="remove_favorite">取消收藏</string>
+    <style name="Theme.NewsJetpack" parent="Theme.Material3.DayNight.NoActionBar">
+        
+        <item name="colorPrimary">@color/purple_500</item>
+        <item name="colorPrimaryVariant">@color/purple_700</item>
+        <item name="colorOnPrimary">@color/white</item>
+        
+        <item name="colorSecondary">@color/teal_200</item>
+        <item name="colorSecondaryVariant">@color/teal_700</item>
+        <item name="colorOnSecondary">@color/black</item>
+        
+        <item name="android:statusBarColor">?attr/colorPrimaryVariant</item>
+    </style>
+</resources>

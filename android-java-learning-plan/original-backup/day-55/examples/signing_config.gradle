@@ -1,0 +1,43 @@
+// Day 55 示例 1：安全的 Release 签名配置
+// 支持 local.properties 覆盖环境变量，缺失时抛出明确错误
+
+Properties localProps = new Properties()
+File localPropsFile = rootProject.file('local.properties')
+if (localPropsFile.exists()) {
+    localPropsFile.withInputStream { localProps.load(it) }
+}
+
+def getSigningProp(String name, String envName) {
+    return localProps.getProperty(name) ?: System.getenv(envName)
+}
+
+android {
+    signingConfigs {
+        release {
+            def storeFilePath = getSigningProp('RELEASE_STORE_FILE', 'RELEASE_STORE_FILE')
+            def storePassword = getSigningProp('RELEASE_STORE_PASSWORD', 'RELEASE_STORE_PASSWORD')
+            def keyAlias = getSigningProp('RELEASE_KEY_ALIAS', 'RELEASE_KEY_ALIAS')
+            def keyPassword = getSigningProp('RELEASE_KEY_PASSWORD', 'RELEASE_KEY_PASSWORD')
+
+            if (!storeFilePath || !storePassword || !keyAlias || !keyPassword) {
+                throw new GradleException(
+                    "Release signing config is incomplete. " +
+                    "Please set RELEASE_STORE_FILE, RELEASE_STORE_PASSWORD, " +
+                    "RELEASE_KEY_ALIAS, and RELEASE_KEY_PASSWORD in local.properties or environment variables."
+                )
+            }
+
+            this.storeFile = file(storeFilePath)
+            this.storePassword = storePassword
+            this.keyAlias = keyAlias
+            this.keyPassword = keyPassword
+        }
+    }
+    buildTypes {
+        release {
+            signingConfig signingConfigs.release
+            minifyEnabled true
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+}

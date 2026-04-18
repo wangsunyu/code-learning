@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Local Notes</string>
+    <string name="add_note">Add Note</string>
+    <string name="search">Search</string>
+    <string name="hint_title">Title</string>
+    <string name="hint_content">Content</string>
+    <string name="pick_image">Pick Image</string>
+    <string name="save">Save</string>
+    <string name="note_image">Note Image</string>
+</resources>

@@ -1,0 +1,50 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.example.flavordemo'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId "com.example.flavordemo"
+        minSdk 24
+        targetSdk 34
+        versionCode 1
+        versionName "1.0"
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            proguardFiles getDefaultProguardFile('proguard-android-optimize.txt'), 'proguard-rules.pro'
+        }
+    }
+
+    flavorDimensions "brand"
+    productFlavors {
+        chery {
+            applicationId "com.example.flavordemo.chery"
+            versionCode 101
+            versionName "1.0.1-chery"
+            buildConfigField "String", "CAR_MODEL", "\"CheryE0YFL\""
+            buildConfigField "boolean", "HAS_SUNROOF", "true"
+        }
+        exeed {
+            applicationId "com.example.flavordemo.exeed"
+            versionCode 201
+            versionName "1.0.1-exeed"
+            buildConfigField "String", "CAR_MODEL", "\"ExeedLX\""
+            buildConfigField "boolean", "HAS_SUNROOF", "false"
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.appcompat:appcompat:1.6.1'
+}

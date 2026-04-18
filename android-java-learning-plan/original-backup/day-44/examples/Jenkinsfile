@@ -1,0 +1,60 @@
+pipeline {
+    agent {
+        docker {
+            image 'android-sdk:34-jdk17'
+            // 将 Gradle 缓存目录挂载为持久化卷，加速后续构建
+            args '-v gradle-cache:/root/.gradle/caches'
+        }
+    }
+    options {
+        buildDiscarder(logRotator(numToKeepStr: '20'))
+    }
+    stages {
+        stage('Checkout') {
+            steps {
+                checkout scm
+            }
+        }
+        stage('Build & Unit Test') {
+            steps {
+                sh './gradlew assembleDebug testDebugUnitTest'
+            }
+        }
+        stage('Static Analysis') {
+            steps {
+                sh './gradlew lintDebug'
+            }
+        }
+        stage('Sign & Package') {
+            steps {
+                withCredentials([
+                    file(credentialsId: 'release-keystore', variable: 'KEYSTORE_FILE'),
+                    string(credentialsId: 'keystore-password', variable: 'KEYSTORE_PASSWORD'),
+                    string(credentialsId: 'key-alias', variable: 'KEY_ALIAS'),
+                    string(credentialsId: 'key-password', variable: 'KEY_PASSWORD')
+                ]) {
+                    sh '''
+                        ./gradlew assembleRelease \
+                            -Pandroid.injected.signing.store.file=$KEYSTORE_FILE \
+                            -Pandroid.injected.signing.store.password=$KEYSTORE_PASSWORD \
+                            -Pandroid.injected.signing.key.alias=$KEY_ALIAS \
+                            -Pandroid.injected.signing.key.password=$KEY_PASSWORD
+                    '''
+                }
+            }
+        }
+        stage('Distribute') {
+            steps {
+                echo 'firebase appdistribution:distribute app/build/outputs/apk/release/app-release.apk --groups qa-team'
+            }
+        }
+    }
+    post {
+        always {
+            archiveArtifacts artifacts: 'app/build/outputs/apk/**/*.apk,**/lint-results-*.html', allowEmptyArchive: true
+        }
+        failure {
+            echo 'Notify Slack: Build failed. See logs for details.'
+        }
+    }
+}
